@@ -1,0 +1,23 @@
+{
+  "name": "pi-token-budget-local",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Recoverable bash-output budgeting for Pi, without extra model calls",
+  "type": "module",
+  "engines": { "node": ">=22.19.0" },
+  "pi": {
+    "extensions": ["./src/index.ts"],
+    "skills": ["./skills"]
+  },
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "smoke": "node --import tsx scripts/smoke.ts"
+  },
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "0.85.1",
+    "@types/node": "^24.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.0"
+  }
+}
